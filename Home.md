@@ -7,6 +7,7 @@ External packages/libraries used:
 * ModernUICharts - greate library of modern-looking charts for WPF/Silverlight/UWP, [modernuicharts.codeplex.com](https://modernuicharts.codeplex.com/)
 * Newtonsoft.Json - library to parse json data, [newtonsoft.com](http://www.newtonsoft.com/json)
 * Moq - for testing, [github](https://github.com/moq/moq4)
+* PKCode.Scripting - quite old library written by me to execute C# code
 
 
 
